@@ -37,6 +37,9 @@ DEFAULT_INCLUDED_PATTERNS: list[str] = [
     "**/*.hxx",  # C++ headers
     "**/*.hh",  # C++ headers
     "**/*.cs",  # C#
+    "**/*.ex",  # Elixir
+    "**/*.exs",  # Elixir script
+    "**/*.heex",  # Phoenix HEEx templates
     "**/*.sql",  # SQL
     "**/*.sh",  # Shell
     "**/*.bash",  # Bash
