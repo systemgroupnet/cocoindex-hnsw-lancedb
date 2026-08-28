@@ -746,8 +746,10 @@ embedding:
 | csharp | csharp, cs | `.cs` |
 | css | | `.css`, `.scss` |
 | dtd | | `.dtd` |
+| elixir | ex, exs | `.ex`, `.exs` |
 | fortran | f, f90, f95, f03 | `.f`, `.f90`, `.f95`, `.f03` |
 | go | golang | `.go` |
+| heex | | `.heex` |
 | html | | `.html`, `.htm` |
 | java | | `.java` |
 | javascript | js | `.js` |

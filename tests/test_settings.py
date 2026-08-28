@@ -60,6 +60,7 @@ def test_default_user_settings() -> None:
 def test_default_project_settings() -> None:
     s = default_project_settings()
     assert s.include_patterns == DEFAULT_INCLUDED_PATTERNS
+    assert {"**/*.ex", "**/*.exs", "**/*.heex"} <= set(s.include_patterns)
     assert s.exclude_patterns == DEFAULT_EXCLUDED_PATTERNS
     assert s.language_overrides == []
 
